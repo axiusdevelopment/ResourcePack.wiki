@@ -4,7 +4,7 @@
 
 ## Configuration
 ### 1.3-2.2 (MC1.8-MC1.12)
-- [Config.YML]
+- [Config.YML](https://github.com/axiusdevelopment/ResourcePack/wiki/1.3-2.2-CONFIG.YML)
 - [Messages.YML]
 ### 2.4 (MC1.13-MC1.14)
 - [Config.YML]
