@@ -1,4 +1,3 @@
-# Contents
 ## Installation
 - [Downloading](https://github.com/axiusdevelopment/ResourcePack/wiki/1.-Downloading)
 - [Installation](https://github.com/axiusdevelopment/ResourcePack/wiki/2.-Installation)
