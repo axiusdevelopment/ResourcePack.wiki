@@ -7,7 +7,7 @@
 - [Config.YML](https://github.com/axiusdevelopment/ResourcePack/wiki/1.3-2.2-CONFIG.YML)
 - [Messages.YML](https://github.com/axiusdevelopment/ResourcePack/wiki/1.3-2.2-MESSAGES.YML)
 ### 2.4 (MC1.13-MC1.14)
-- [Config.YML]
+- [Config.YML](https://github.com/axiusdevelopment/ResourcePack/wiki/2.4-CONFIG.YML)
 - [Messages.YML]
 
 ## Other Links
