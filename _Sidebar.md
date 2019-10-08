@@ -10,6 +10,11 @@
 - [Config.YML](https://github.com/axiusdevelopment/ResourcePack/wiki/2.4-CONFIG.YML)
 - [Messages.YML](https://github.com/axiusdevelopment/ResourcePack/wiki/2.4-MESSAGES.YML)
 
+## Usage
+- [Player Commands]
+- [Moderator Commands]
+- [Admin Commands]
+
 ## Other Links
 Spigot - https://www.spigotmc.org/resources/resourcepack.43639/
 Donation - https://www.paypal.me/axius
