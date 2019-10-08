@@ -11,9 +11,9 @@
 - [Messages.YML](https://github.com/axiusdevelopment/ResourcePack/wiki/2.4-MESSAGES.YML)
 
 ## Usage
-- [Player Commands]
-- [Moderator Commands]
-- [Admin Commands]
+- [Player Commands](https://github.com/axiusdevelopment/ResourcePack/wiki/Player-Commands)
+- [Moderator Commands](https://github.com/axiusdevelopment/ResourcePack/wiki/Moderator-Commands)
+- [Admin Commands](https://github.com/axiusdevelopment/ResourcePack/wiki/Admin-Commands)
 
 ## Other Links
 Spigot - https://www.spigotmc.org/resources/resourcepack.43639/
